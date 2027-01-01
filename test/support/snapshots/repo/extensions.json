@@ -4,6 +4,6 @@
     "ash-functions",
     "uuid-ossp",
     "citext",
-    "ash_money_v5"
+    "ash_money_v6"
   ]
 }

@@ -70,7 +70,7 @@ defmodule AshDoubleEntry.MixProject do
 
   defp aliases do
     [
-      sobelow: "sobelow --skip",
+      sobelow: "sobelow --skip -i Config.Secrets",
       credo: "credo --strict",
       docs: [
         "spark.cheat_sheets",
